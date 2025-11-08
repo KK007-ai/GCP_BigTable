@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "big-data-471616",
+  "private_key_id": "5cfc10ad78cd23975514488f1ed6336f641df3fe",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDkWkJ0TTqo0mY1\nWDH6FucSc9u7vhLStwoHc/DrkjL0Vo2+jJJSc8GbJlCjudiAs6IFFWxod67lhNpe\n9dh7Ni4d56U+EV6Rzb4bUOrctvbUYMt0S/HWGPrWfgVUKUtkPiIdVFSzHHkOOuIH\nt9+atSU/+jFnEQBWqywPuflMll/WzHVVTFIDku3yfjOXD94aoKAu6/4y9ef0phK0\n/dlcjUs+/7XN+/iKa+SEKXWJaji0OHeuPP9AXxIbPXUqGs8ifDDddPeinCXWHAI2\nz7YZgVtfw6aPMZmu/ZHWi5SBzb6zzHoYJ9OL1F44e+v0LCvLCfJn9FLIIOtk5XzE\nEhrpe14BAgMBAAECggEAFZenUwH+evoyKfcl+qTxwp/r9iu58ezW6O+Ap3XSlaId\nkxgNufgyJW6RD3pCS6Ewv9RPxO0UP6W5VGNgzf3IjJFb4auYyqauxDx5iNdQLbLd\naijIPFtuVJvj+xpQg7EQXr+bprgZhkvxFZPAdAuO8ybARyOnaYqUBwSp2yEY/OF4\nuL4qSISWGmn+a/Hf7JERIMsAfeTc2YGAtGNRpXEb8NqUlnnzS+jtLxXk9x3pxM6+\nKnAXWA+VTR5dbl7K773MkxMZTMg/8QUUVzixjSe6LTlWr3hQDgwuaHaoVV8sET3/\nbuHeAaPaqujIFlEULE3cUEXiaMaq1G1dEfN9w3FR1QKBgQDz6s51uKtLK1lbrRlA\neJ7v+hRCH7259nwfEY4pt9Y7Lin54k/60wtHHVM+RRloNT+oMrkov7Ewo/nqE0Zq\nskLr/dZiZrXsFWbDFXE0ozV6rNRuA+aKnM8SMcxAhBh7HYmSUoyYOfz3KoLWiFC6\nYVmc9GQWag4Bh/2zm9jd79PlDwKBgQDvqhKowBuJiYvWOQTfi72fHBer2CwgrPl8\na994a+HYLKgRY6fzuZlUfQ75YjAkiF6Zpc5e5yxRDq4PVZyxgFh8kKXL+Z1oLKam\nL+iytdH1ESRZhIS01ZxoEe2FesZZLNWxvjMNPNyNuxYARDFD/zsR0ifmKrjU/08V\nEo3FV+Er7wKBgEMIpeLudIz9BdrPEKCKRcvX45dkl8Syu9vh/Dr03fh3sGuPScG6\nHGBX69eyL9BWyf7UqdRMEks21WkCERkjkoa+xRtX9OlD3HECxJDdxcXIF72Abuxr\nOfFbJDIa24uCS5ud+iufzCi1Uy3YWq9OL82V0KfkT6MWF6Az1X7w+T/7AoGBANsG\nTbkkn8XpCv/C6j414hxnuwZUL7fI/NQFbZwK08IQxaPmtFXb11HMXIPyhNbOPc4j\nJl+62thVFyNydRoOlk94jdzEiWLr83zLKdkwqulROiwJHJJ66U5+m9gxpNVYUQ74\nKIW/ijyIromdyHxA48XcjpQdlP8rOCWk6CVis6jHAoGBAObxDCZWPsgurK9qcs90\nNWGAhXmHGvjbfiFaZ2GQh7ED94kVJ1viaDnKRksH9yrF4CZFJIyYC88wntXhXdlm\nCSbFL2IV0TxiR2dYGA6HM4oC4Yy3rRrVeKKSME6cUMNQEWbhlX6P1lg0KjLUgDIM\nZLNaSA3B2FYBHPa8np4TdjjJ\n-----END PRIVATE KEY-----\n",
+  "client_email": "bigtable-app-runner@big-data-471616.iam.gserviceaccount.com",
+  "client_id": "105831707363006634208",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/bigtable-app-runner%40big-data-471616.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
